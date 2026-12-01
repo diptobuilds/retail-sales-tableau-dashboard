@@ -1,6 +1,6 @@
 # Executive Sales & Profitability Overview (Tableau Dashboard)
 
-🔗 **[Interact with the Live Dashboard on Tableau Public]((https://public.tableau.com:9443/views/retail-sales-tableau-dashboard/ExecutiveSalesProfitabilityOverview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))**
+🔗 **[Interact with the Live Dashboard on Tableau Public](https://public.tableau.com:9443/views/retail-sales-tableau-dashboard/ExecutiveSalesProfitabilityOverview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 ![Executive Sales & Profitability Overview](dashboard_preview.png)
 
